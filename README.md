@@ -66,12 +66,7 @@ lib/
 
 The About dialog currently contains these details. Confirm they match your official university records before submission.
 
-## Before final submission
-1. Run `flutter pub get`, `flutter analyze` and test on an emulator/device.
-2. Commit the generated `pubspec.lock` file.
-3. Add at least three genuine screenshots from your running app (Home, Meal Details, Favorites) in a `screenshots/` folder and embed them here.
-4. Confirm the About screen has the student photo if this is required by your instructor.
-5. Clone this repository into a fresh folder and run it again to verify setup.
+
 
 ## Notes
 TheMealDB is a public API; network access is required. API response times and availability depend on the service.
