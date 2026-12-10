@@ -1,12 +1,39 @@
-build/
-.dart_tool/
-.packages
-.pub-cache/
-.pub/
-.flutter-plugins
-.flutter-plugins-dependencies
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Editors
+*.iml
+*.ipr
+*.iws
 .idea/
 .vscode/
-*.iml
-.DS_Store
-coverage/
+
+# Flutter and Dart
+.dart_tool/
+.pub-cache/
+.pub/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+/build/
+
+# Generated Android files
+/android/.gradle/
+/android/local.properties
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Generated symbols
+app.*.symbols
+app.*.map.json
