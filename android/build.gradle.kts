@@ -1,4 +1,5 @@
 allprojects {
+<<<<<<< HEAD
     repositories {
         google()
         mavenCentral()
@@ -22,3 +23,15 @@ subprojects {
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
+=======
+    repositories { google(); mavenCentral() }
+}
+
+val newBuildDir = rootProject.layout.buildDirectory.dir("../../build").get()
+rootProject.layout.buildDirectory.value(newBuildDir)
+subprojects {
+    project.layout.buildDirectory.value(newBuildDir.dir(project.name))
+    project.evaluationDependsOn(":app")
+}
+tasks.register<Delete>("clean") { delete(rootProject.layout.buildDirectory) }
+>>>>>>> origin/main

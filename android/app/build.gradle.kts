@@ -1,18 +1,29 @@
 plugins {
     id("com.android.application")
+<<<<<<< HEAD
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+=======
+    id("org.jetbrains.kotlin.android")
+>>>>>>> origin/main
     id("dev.flutter.flutter-gradle-plugin")
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.flutter_application_1"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
+=======
+    namespace = "com.example.recipe_explorer"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+>>>>>>> origin/main
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
+<<<<<<< HEAD
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
@@ -47,3 +58,19 @@ kotlin {
 flutter {
     source = "../.."
 }
+=======
+    defaultConfig {
+        applicationId = "com.example.recipe_explorer"
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+    buildTypes {
+        release { signingConfig = signingConfigs.getByName("debug") }
+    }
+}
+
+kotlin { compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 } }
+flutter { source = "../.." }
+>>>>>>> origin/main
